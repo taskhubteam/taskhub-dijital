@@ -74,6 +74,16 @@ export const WORKS: Work[] = [
     url: "https://www.novel-network.com/",
   },
   {
+    slug: "reelsmith",
+    title: "Reelsmith",
+    category: "Browser Video Editor",
+    type: "media",
+    summary:
+      "A free online video editor that runs in the browser: multi-track timeline, titles, transitions, color, auto captions and fast MP4 export — and the files never leave the user's computer.",
+    tags: ["Web app", "JavaScript", "Video editing"],
+    url: "https://reelsmithapp.com/",
+  },
+  {
     slug: "kcpsuppliesinc",
     title: "KCP Supplies & Logistics Inc.",
     category: "Promotional Products",

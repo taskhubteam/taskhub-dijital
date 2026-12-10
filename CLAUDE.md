@@ -98,7 +98,7 @@ GitHub: push over HTTPS with the `taskhubteam` gh login (SSH resolves to `mofizu
 | `src/app/(site)/*/page.tsx` | Public routes: metadata (`pageMetadata`) + JSON-LD, render `src/views/*` |
 | `src/views/*.jsx`, `src/components/*.jsx` | Original page designs (client components, SSR'd) |
 | `src/app/(site)/blog/*`, `src/components/blog/*` | Blog list (category chips) + article page |
-| `src/app/(site)/portfolio`, `src/content/portfolio.ts` | 16 client sites, screenshots in `public/images/work` |
+| `src/app/(site)/portfolio`, `src/content/portfolio.ts` | 17 projects (incl. Reelsmith), screenshots in `public/images/work` |
 | `src/app/(site)/privacy-policy`, `terms-of-service`, `src/components/LegalPage.tsx` | Legal pages |
 | `src/app/admin/*`, `src/components/admin*` | Admin: posts (SEO panel), categories, media, messages, settings |
 | `src/lib/site.ts` | **Single source of truth** for NAP, URLs, PAGES list (nav/sitemap/llms/search) |
@@ -180,5 +180,8 @@ GitHub: push over HTTPS with the `taskhubteam` gh login (SSH resolves to `mofizu
 - [ ] Optional: daily cron that pings IndexNow for posts that went live that day.
 - [ ] Optional: set Hostinger mail CNAMEs (autoconfig, autodiscover, hostingermail-a/b/c) to DNS only.
 - [ ] Optional: delete the old `nextjs` branch on GitHub.
+- 2026-12-10: backlinks to the owner's Reelsmith (https://reelsmithapp.com/, built by Algo Matryx): /portfolio card
+  (media) + one in-text link each in posts `sports-organization-website`, `local-seo-for-small-business`,
+  `mern-stack-web-app` (D1). No sitewide/footer links (link-scheme risk).
 - Ideas: more service landing pages (e.g. WordPress development, Shopify development), case studies
   with real client quotes (only with permission), keep publishing posts after Dec 1.
